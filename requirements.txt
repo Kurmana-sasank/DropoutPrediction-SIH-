@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+joblib
+plotly
+matplotlib
+catboost
+xgboost
+lightgbm
+streamlit>=1.32.0
+altair>=5.0.0
+streamlit-folium
+folium
+prophet
+imbalanced-learn
+tqdm
+scipy
